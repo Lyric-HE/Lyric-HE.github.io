@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhang Shize — AIAT Student Portfolio</title>
+  <meta name="description" content="Personal portfolio of a student at the Academy of Artificial Intelligence and Advanced Technology, Xi'an Jiaotong-Liverpool University. Coursework, skills and contact details.">
+  <meta name="author" content="Your Name">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- The colour scheme is chosen before first paint so the page does not flash. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        root.setAttribute('data-theme', stored || (prefersDark ? 'dark' : 'light'));
+      } catch (e) { /* localStorage can be unavailable in private mode */ }
+      /* The "js" class lets the stylesheet hide and then reveal elements on
+         scroll; without JavaScript all content stays visible. */
+      root.className = root.className ? root.className + ' js' : 'js';
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Back to the top of the page">
+        <span class="brand-mark" aria-hidden="true">ZS</span>
+        <!-- REPLACE: initials used in the round mark (e.g. "YX") -->
+        <span class="brand-text">
+          <strong>Zhang Shize</strong>
+          <!-- REPLACE: full name above -->
+          <span>AIAT · XJTLU</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#coursework">Coursework</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button"
+              aria-label="Switch to dark colour scheme" aria-pressed="false">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"></path>
+        </svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 8.5 8.5 0 1 0 20.5 14.5Z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================================================================
+         Hero
+         ================================================================ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Xi'an Jiaotong-Liverpool University · Taicang</p>
+          <h1 id="hero-title">Zhang Shize</h1>
+          <!-- REPLACE: your full name in the h1 above -->
+          <p class="hero-role">
+            Undergraduate at the <strong>Academy of Artificial Intelligence and
+            Advanced Technology (AIAT)</strong>, interested in networking,
+            distributed data processing and applied machine learning.
+          </p>
+          <!-- REPLACE: degree programme (e.g. "BSc (Hons) Artificial Intelligence")
+               and your own research interests -->
+          <div class="hero-actions">
+            <a class="button button-primary" href="#coursework">View coursework</a>
+            <a class="button button-ghost" href="#contact">Get in touch</a>
+          </div>
+          <dl class="hero-facts">
+            <div>
+              <dt>Location</dt>
+              <dd>Taicang, Jiangsu, China</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Networks · Distributed computing</dd>
+            </div>
+            <div>
+              <dt>Module</dt>
+              <dd>CSI205TC Networking and Distributed Computing</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="hero-card-inner">
+            <span class="hero-card-label">CSI205TC</span>
+            <span class="hero-card-value">GitHub Pages</span>
+            <span class="hero-card-caption">HTML · CSS · JavaScript</span>
+            <ul class="hero-card-list">
+              <li>Semantic HTML</li>
+              <li>Responsive layout</li>
+              <li>Dark / light theme</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         About
+         ================================================================ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">A short introduction</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-body reveal">
+            <p>
+              I am an undergraduate student at the Academy of Artificial
+              Intelligence and Advanced Technology (AIAT) at Xi'an
+              Jiaotong-Liverpool University. My studies sit between computer
+              science and artificial intelligence: I build small systems, then
+              measure how they behave.
+            </p>
+            <!-- REPLACE: replace this paragraph with your own introduction
+                 (where you are from, what you enjoy building, current interests) -->
+            <p>
+              In <em>CSI205TC Networking and Distributed Computing</em> I worked
+              from the socket layer upwards: a TCP/UDP video streamer in Python,
+              this website and its network analysis, a MapReduce implementation,
+              Hadoop and Spark word-count jobs, and a Spark machine-learning
+              pipeline. The coursework cards below summarise each piece.
+            </p>
+            <p>
+              This site is deliberately built with plain HTML, CSS and
+              JavaScript. There is no framework and no external dependency, so
+              the page loads quickly, works offline, and is simple enough to read
+              in full.
+            </p>
+          </div>
+          <aside class="about-aside reveal" aria-label="Quick profile">
+            <div class="aside-card">
+              <h3>At a glance</h3>
+              <ul class="plain-list">
+                <li><span>University</span><strong>XJTLU</strong></li>
+                <li><span>School</span><strong>AIAT</strong></li>
+                <li><span>Campus</span><strong>Taicang</strong></li>
+                <li><span>Module</span><strong>CSI205TC</strong></li>
+                <li><span>Student ID</span><strong>2472489</strong></li>
+              </ul>
+              <!-- REPLACE: student ID can be shown here if you want it public,
+                   for example STUDENT-ID: 1234567. Keep it private if you prefer. -->
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Skills
+         ================================================================ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">Tools I work with</h2>
+          <p class="section-lead">
+            Everything below was used directly in this module's coursework, not
+            copied from a course catalogue.
+          </p>
+          <!-- REPLACE: adjust the skill lists to match your own experience -->
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Programming</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>SQL</li>
+              <li>JavaScript</li>
+              <li>HTML / CSS</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Networking</h3>
+            <ul class="tag-list">
+              <li>TCP / UDP sockets</li>
+              <li>DNS</li>
+              <li>TLS</li>
+              <li>HTTP</li>
+              <li>Wireshark</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Data engineering</h3>
+            <ul class="tag-list">
+              <li>Hadoop HDFS</li>
+              <li>MapReduce</li>
+              <li>Apache Spark</li>
+              <li>PySpark</li>
+              <li>pandas</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Machine learning</h3>
+            <ul class="tag-list">
+              <li>Spark MLlib</li>
+              <li>scikit-learn</li>
+              <li>Feature engineering</li>
+              <li>Model evaluation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Coursework
+         ================================================================ -->
+    <section class="section section-alt" id="coursework" aria-labelledby="coursework-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Coursework</p>
+          <h2 id="coursework-title">CSI205TC projects</h2>
+          <p class="section-lead">
+            Five assessed pieces from one module. Each one produced code,
+            measurements and a written analysis.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <span class="project-index" aria-hidden="true">01</span>
+            <h3>Video streaming over TCP and UDP</h3>
+            <p>
+              A Python video server and client that stream a test sequence over
+              raw TCP and UDP sockets, with a custom frame header carrying the
+              frame index and a timestamp. I measured goodput, latency and loss
+              under both transports.
+            </p>
+            <ul class="tag-list tag-list-small">
+              <li>Python</li>
+              <li>Sockets</li>
+              <li>TCP / UDP</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal project-card-current">
+            <span class="project-index" aria-hidden="true">02</span>
+            <h3>Personal webpage and network analysis</h3>
+            <p>
+              This page. A responsive personal site built with semantic HTML,
+              custom-property CSS and vanilla JavaScript, deployed on GitHub
+              Pages, then analysed with nslookup, ping, tracert, the browser
+              developer tools and Wireshark.
+            </p>
+            <ul class="tag-list tag-list-small">
+              <li>HTML / CSS / JS</li>
+              <li>GitHub Pages</li>
+              <li>DNS · TCP · TLS</li>
+            </ul>
+            <p class="project-note">You are looking at it now.</p>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="project-index" aria-hidden="true">03</span>
+            <h3>MapReduce in Python</h3>
+            <p>
+              A from-scratch MapReduce implementation: mapper, combiner,
+              partitioner and reducer, plus a small scheduler, benchmarked on a
+              text corpus to show how the number of workers and partitions
+              affects total runtime.
+            </p>
+            <ul class="tag-list tag-list-small">
+              <li>Python</li>
+              <li>MapReduce</li>
+              <li>Parallelism</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="project-index" aria-hidden="true">04</span>
+            <h3>Word counting with Hadoop and Spark</h3>
+            <p>
+              The same word-count job implemented twice: a Hadoop Streaming job
+              running against HDFS, and a Spark job running in local mode. The
+              report compares runtime, shuffle behaviour and lines of code.
+            </p>
+            <ul class="tag-list tag-list-small">
+              <li>Hadoop</li>
+              <li>Spark</li>
+              <li>HDFS</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="project-index" aria-hidden="true">05</span>
+            <h3>Machine learning with Spark</h3>
+            <p>
+              A PySpark MLlib pipeline for a supervised classification task:
+              string indexing, one-hot encoding, vector assembly, model tuning
+              and evaluation on held-out data, with runtime scaling against the
+              number of cores.
+            </p>
+            <ul class="tag-list tag-list-small">
+              <li>PySpark</li>
+              <li>MLlib</li>
+              <li>Evaluation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Contact
+         ================================================================ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Say hello</h2>
+            <p class="section-lead">
+              The best way to reach me is on GitHub, where this site's
+              source lives.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <!-- REPLACE: your real email address in the href and the text above -->
+            <a class="button button-primary" href="https://github.com/Lyric-HE" rel="noopener">
+              github.com/Lyric-HE
+            </a>
+            <!-- REPLACE: your GitHub profile URL in the href and the text above -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        © <span id="year">2026</span> Zhang Shize.
+        <!-- REPLACE: full name above -->
+        Built by hand with HTML, CSS and JavaScript. Hosted on GitHub Pages.
+      </p>
+      <p class="footer-meta">
+        CSI205TC Networking and Distributed Computing ·
+        <a href="#top">Back to top</a>
+      </p>
+      <!-- REPLACE: add your student ID only if your submission requires it. -->
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
